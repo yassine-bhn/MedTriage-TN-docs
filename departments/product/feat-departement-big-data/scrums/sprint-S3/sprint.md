@@ -1,0 +1,15 @@
+---
+scrum_status: planning
+evidence_status: proposal
+verified: false
+closed: false
+---
+
+# Sprint S3 — feat-departement-big-data
+
+- Goal: Scrum S3 — `feat-departement-big-data` (source heading; not an executed goal)
+- Canonical source: `departments/product/feat-departement-big-data/scrums/scrum-S3.md` if present; existing `docs/sprints`, `_project/scrum-master`, and feature/ticket sources remain authoritative.
+- Scope selection: `_project/scrum-master/sprint-scaffolding-design.md`.
+- Committed scope: `TBD`; nothing invented; `unknown` capacity; no committed dates; no active sprint.
+- Owner: `TBD`; human PO/clinician/legal/licence gates `needs-human` where applicable.
+- Safety: nothing verified; no diagnosis; no clinical/legal/licence/production claims; no real patient data; no PII.

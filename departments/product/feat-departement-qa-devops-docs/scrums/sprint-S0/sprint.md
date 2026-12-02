@@ -1,0 +1,15 @@
+---
+scrum_status: planning
+evidence_status: proposal
+verified: false
+closed: false
+---
+
+# Sprint S0 — feat-departement-qa-devops-docs
+
+- Goal: Scrum S0 — `feat-departement-qa-devops-docs` (source heading; not an executed goal)
+- Canonical source: `departments/product/feat-departement-qa-devops-docs/scrums/scrum-S0.md` if present; existing `docs/sprints`, `_project/scrum-master`, and feature/ticket sources remain authoritative.
+- Scope selection: `_project/scrum-master/sprint-scaffolding-design.md`.
+- Committed scope: `TBD`; nothing invented; `unknown` capacity; no committed dates; no active sprint.
+- Owner: `TBD`; human PO/clinician/legal/licence gates `needs-human` where applicable.
+- Safety: nothing verified; no diagnosis; no clinical/legal/licence/production claims; no real patient data; no PII.

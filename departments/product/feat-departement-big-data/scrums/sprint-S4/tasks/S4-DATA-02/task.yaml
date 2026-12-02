@@ -1,0 +1,26 @@
+# Generated additive proposal; canonical source remains authoritative.
+id: "S4-DATA-02"
+department: "feat-departement-big-data"
+sprint: "S4"
+track: unknown
+canonical_source: "departments/product/feat-departement-big-data/scrums/scrum-S4.md"
+source_status: proposal
+scrum_status: planning
+evidence_status: not-verified
+committed: false
+owner: TBD
+estimate: unknown
+dependencies: []
+acceptance_status: TBD
+blocked: false
+blocked_reason: TBD
+needs_human: true
+capacity: unknown
+provenance:
+  source: "departments/product/feat-departement-big-data/scrums/scrum-S4.md"
+  source_date: unknown
+  recorded_by: scaffold-generator
+  recorded_on: '2026-11-29'
+  evidence_ids: []
+  assumption_ids: []
+  note: 'Generated structural scaffold only; no delivery, verification, clinical, legal, licence, production, or promotion evidence.'
